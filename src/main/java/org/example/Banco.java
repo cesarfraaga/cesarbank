@@ -18,4 +18,8 @@ public class Banco {
         }
         return null;
     }
+
+    public List<Conta> getContas() {
+        return contas;
+    }
 }
