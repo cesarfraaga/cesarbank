@@ -14,11 +14,11 @@ public abstract class Conta {
         this.saldo = saldo;
     }
 
-    public abstract void sacar(double valor);
+    public abstract void sacar(double valor) throws SaldoInsuficienteException;
 
     public abstract void depositar(double valor);
 
-    public abstract void transferir(int contaDestino, double valor, Banco banco);
+    public abstract void transferir(int contaDestino, double valor, Banco banco) throws SaldoInsuficienteException;
 
     public String getNome() {
         return nome;

@@ -1,7 +1,10 @@
 package org.example;
 
+import java.util.HashMap;
+import java.util.Map;
+
 public class Main {
-    public static void main(String[] args) {
+    public static void main(String[] args) throws SaldoInsuficienteException {
         Banco banco = new Banco();
 
         Conta conta1 = new ContaCorrente(1, "César Fraga da Silva", "123456", 0);
@@ -18,7 +21,7 @@ public class Main {
         conta1.depositar(1000);
         System.out.println("Saldo da conta 1: " + conta1.getSaldo());
 
-        conta1.sacar(500);
+        conta1.sacar(1500);
         System.out.println("Saldo da conta 1: " + conta1.getSaldo());
         System.out.println("Saldo da conta 2: " + conta2.getSaldo());
 
@@ -52,5 +55,15 @@ public class Main {
         System.out.println("Saldo da conta 3 após rendimento: " + conta3.getSaldo());
         System.out.println("Saldo da conta 4 após rendimento: " + conta4.getSaldo());
         System.out.println("----------------------------------------------");
+
+/*        Map<Integer, Funcionario> funcionarioMap = new HashMap<>();
+
+        Funcionario funcionario = new Funcionario(1, "César Fraga", "123456");
+
+        funcionarioMap.put(1, funcionario);
+
+        System.out.println(funcionarioMap.get(1));*/
+
+
     }
 }
